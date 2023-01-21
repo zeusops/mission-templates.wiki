@@ -32,6 +32,7 @@
 | Rahmadi | `intro` |
 | Ruha | `ruha` |
 | Sahrani | `sara` |
+| Scottish Highlands | `oski_corran` |
 | Shapur | `Shapur_BAF` |
 | Southern Sahrani | `saralite` |
 | Stratis | `Stratis` |
