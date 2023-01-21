@@ -1,3 +1,4 @@
+These are the names that are used as part of the mission filename on each map.
 
 | Map name | classname |
 | ------------- | ------------- |
